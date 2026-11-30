@@ -21,7 +21,7 @@
   },
   "coral": {
     "ko": "산호",
-    "definition": "A small sea animal that helps form hard, colorful reefs."
+    "definition": "A hard sea structure made by tiny animals."
   },
   "octopus": {
     "ko": "문어",
@@ -141,7 +141,7 @@
   },
   "riddle": {
     "ko": "수수께끼",
-    "definition": "A puzzling question with a hidden answer."
+    "definition": "A puzzling question that must be solved."
   },
   "notebook": {
     "ko": "공책",
@@ -177,7 +177,7 @@
   },
   "dream": {
     "ko": "꿈",
-    "definition": "A word in the story describing dream."
+    "definition": "A series of thoughts and pictures during sleep."
   },
   "waiting": {
     "ko": "기다리는 중인",
@@ -700,320 +700,316 @@
     "definition": "An expression used in the story: bye."
   },
   "jack": {
-    "ko": "jack을 뜻하는 말",
-    "definition": "A useful story word: jack."
+    "ko": "잭",
+    "definition": "The older brother who likes reading and taking notes."
   },
   "asked": {
-    "ko": "asked을 뜻하는 말",
-    "definition": "A useful story word: asked."
+    "ko": "물었다",
+    "definition": "Spoke to get information or an answer."
   },
   "some": {
     "ko": "some을 뜻하는 말",
-    "definition": "A useful story word: some."
+    "definition": "An amount that is not stated exactly."
   },
   "dreams": {
     "ko": "dreams을 뜻하는 말",
-    "definition": "A useful story word: dreams."
-  },
-  "aren": {
-    "ko": "aren을 뜻하는 말",
-    "definition": "A useful story word: aren."
+    "definition": "Thoughts and pictures experienced during sleep."
   },
   "annie": {
-    "ko": "annie을 뜻하는 말",
-    "definition": "A useful story word: annie."
+    "ko": "애니",
+    "definition": "Jack’s younger sister, who is curious and adventurous."
   },
   "opened": {
-    "ko": "opened을 뜻하는 말",
-    "definition": "A useful story word: opened."
+    "ko": "떴다",
+    "definition": "Moved something from closed to open."
   },
   "door": {
     "ko": "door을 뜻하는 말",
-    "definition": "A useful story word: door."
+    "definition": "A movable entrance to a room or building."
   },
   "later": {
     "ko": "later을 뜻하는 말",
-    "definition": "A useful story word: later."
+    "definition": "At a time after now or after another time."
   },
   "downstairs": {
     "ko": "downstairs을 뜻하는 말",
-    "definition": "A useful story word: downstairs."
+    "definition": "On or toward a lower floor."
   },
   "going": {
     "ko": "going을 뜻하는 말",
-    "definition": "A useful story word: going."
+    "definition": "Moving or traveling to another place."
   },
   "early": {
     "ko": "early을 뜻하는 말",
-    "definition": "A useful story word: early."
+    "definition": "Before the usual or expected time."
   },
   "called": {
-    "ko": "called을 뜻하는 말",
-    "definition": "A useful story word: called."
+    "ko": "불렀다",
+    "definition": "Spoke loudly or used a name to get attention."
   },
   "know": {
-    "ko": "know을 뜻하는 말",
-    "definition": "A useful story word: know."
+    "ko": "알다",
+    "definition": "Have information in your mind."
   },
   "morgan": {
-    "ko": "morgan을 뜻하는 말",
-    "definition": "A useful story word: morgan."
+    "ko": "모건",
+    "definition": "The magical librarian who sends Jack and Annie on missions."
   },
   "late": {
     "ko": "late을 뜻하는 말",
-    "definition": "A useful story word: late."
+    "definition": "After the expected time."
   },
   "dove": {
     "ko": "dove을 뜻하는 말",
-    "definition": "A useful story word: dove."
+    "definition": "Moved quickly downward into water or through the air."
   },
   "silently": {
     "ko": "silently을 뜻하는 말",
-    "definition": "A useful story word: silently."
+    "definition": "Without making a sound."
   },
   "deep": {
-    "ko": "deep을 뜻하는 말",
-    "definition": "A useful story word: deep."
+    "ko": "깊은",
+    "definition": "Extending far downward or having a low sound."
   },
   "nodded": {
-    "ko": "nodded을 뜻하는 말",
-    "definition": "A useful story word: nodded."
+    "ko": "고개를 끄덕였다",
+    "definition": "Moved the head up and down to show agreement."
   },
   "slowly": {
-    "ko": "slowly을 뜻하는 말",
-    "definition": "A useful story word: slowly."
+    "ko": "천천히",
+    "definition": "At a low speed."
   },
   "might": {
     "ko": "might을 뜻하는 말",
-    "definition": "A useful story word: might."
+    "definition": "Could possibly happen."
   },
   "right": {
-    "ko": "right을 뜻하는 말",
-    "definition": "A useful story word: right."
+    "ko": "맞는",
+    "definition": "Correct or suitable."
   },
   "thought": {
     "ko": "thought을 뜻하는 말",
-    "definition": "A useful story word: thought."
+    "definition": "Used the mind to form an idea."
   },
   "besides": {
     "ko": "besides을 뜻하는 말",
-    "definition": "A useful story word: besides."
+    "definition": "In addition to something else."
   },
   "ever": {
     "ko": "ever을 뜻하는 말",
-    "definition": "A useful story word: ever."
+    "definition": "At any time."
   },
   "visit": {
     "ko": "visit을 뜻하는 말",
-    "definition": "A useful story word: visit."
+    "definition": "Go to see a person or place."
   },
   "place": {
     "ko": "place을 뜻하는 말",
-    "definition": "A useful story word: place."
+    "definition": "A particular area or location."
   },
   "like": {
-    "ko": "like을 뜻하는 말",
-    "definition": "A useful story word: like."
+    "ko": "~처럼, ~와 비슷한",
+    "definition": "Similar to someone or something."
   },
   "again": {
-    "ko": "again을 뜻하는 말",
-    "definition": "A useful story word: again."
+    "ko": "다시",
+    "definition": "One more time."
   },
   "there": {
-    "ko": "there을 뜻하는 말",
-    "definition": "A useful story word: there."
+    "ko": "거기에",
+    "definition": "In or at that place."
   },
   "fish": {
     "ko": "fish을 뜻하는 말",
-    "definition": "A useful story word: fish."
+    "definition": "Animals that live and breathe in water."
   },
   "everywhere": {
     "ko": "everywhere을 뜻하는 말",
-    "definition": "A useful story word: everywhere."
+    "definition": "In all places."
   },
   "floating": {
     "ko": "floating을 뜻하는 말",
-    "definition": "A useful story word: floating."
+    "definition": "Resting or moving on the surface of water or air."
   },
   "swaying": {
     "ko": "swaying을 뜻하는 말",
-    "definition": "A useful story word: swaying."
+    "definition": "Moving gently from side to side."
   },
   "grass": {
     "ko": "grass을 뜻하는 말",
-    "definition": "A useful story word: grass."
+    "definition": "Green plants with narrow leaves covering the ground."
   },
   "eating": {
     "ko": "eating을 뜻하는 말",
-    "definition": "A useful story word: eating."
+    "definition": "Putting food into the mouth and swallowing it."
   },
   "white": {
     "ko": "white을 뜻하는 말",
-    "definition": "A useful story word: white."
+    "definition": "Having the color of snow or milk."
   },
   "sandy": {
     "ko": "sandy을 뜻하는 말",
-    "definition": "A useful story word: sandy."
+    "definition": "Covered with or made of sand."
   },
   "bottom": {
     "ko": "bottom을 뜻하는 말",
-    "definition": "A useful story word: bottom."
+    "definition": "The lowest part of something."
   },
   "peeping": {
     "ko": "peeping을 뜻하는 말",
-    "definition": "A useful story word: peeping."
+    "definition": "Looking quickly or secretly."
   },
   "caves": {
     "ko": "caves을 뜻하는 말",
-    "definition": "A useful story word: caves."
+    "definition": "Natural hollow spaces in rock or underground."
   },
   "starfish": {
     "ko": "starfish을 뜻하는 말",
-    "definition": "A useful story word: starfish."
+    "definition": "A sea animal with arms shaped like a star."
   },
   "jellyfish": {
     "ko": "jellyfish을 뜻하는 말",
-    "definition": "A useful story word: jellyfish."
+    "definition": "A soft sea animal with a bell-shaped body and tentacles."
   },
   "horses": {
     "ko": "horses을 뜻하는 말",
-    "definition": "A useful story word: horses."
+    "definition": "Large animals often ridden or used for pulling."
   },
   "looked": {
-    "ko": "looked을 뜻하는 말",
-    "definition": "A useful story word: looked."
+    "ko": "보았다",
+    "definition": "Directed the eyes toward something."
   },
   "around": {
     "ko": "around을 뜻하는 말",
-    "definition": "A useful story word: around."
+    "definition": "On every side or in a circle."
   },
   "tiny": {
-    "ko": "tiny을 뜻하는 말",
-    "definition": "A useful story word: tiny."
+    "ko": "아주 작은",
+    "definition": "Very small."
   },
   "space": {
     "ko": "space을 뜻하는 말",
-    "definition": "A useful story word: space."
+    "definition": "An empty area or outer area beyond Earth."
   },
   "monday": {
-    "ko": "monday을 뜻하는 말",
-    "definition": "A useful story word: monday."
+    "ko": "월요일",
+    "definition": "The day of the week between Sunday and Tuesday."
   },
   "july": {
-    "ko": "july을 뜻하는 말",
-    "definition": "A useful story word: july."
+    "ko": "7월",
+    "definition": "The seventh month of the year."
   },
   "cannot": {
-    "ko": "cannot을 뜻하는 말",
-    "definition": "A useful story word: cannot."
+    "ko": "~할 수 없다",
+    "definition": "To be unable to do something."
   },
   "fixed": {
     "ko": "fixed을 뜻하는 말",
-    "definition": "A useful story word: fixed."
+    "definition": "Repaired or made stable."
   },
   "defective": {
     "ko": "defective을 뜻하는 말",
-    "definition": "A useful story word: defective."
+    "definition": "Not working correctly."
   },
   "another": {
     "ko": "another을 뜻하는 말",
-    "definition": "A useful story word: another."
+    "definition": "One more or a different one."
   },
   "please": {
     "ko": "please을 뜻하는 말",
-    "definition": "A useful story word: please."
+    "definition": "A polite word used when asking."
   },
   "shouted": {
-    "ko": "shouted을 뜻하는 말",
-    "definition": "A useful story word: shouted."
+    "ko": "소리쳤다",
+    "definition": "Spoke in a very loud voice."
   },
   "read": {
-    "ko": "read을 뜻하는 말",
-    "definition": "A useful story word: read."
+    "ko": "읽었다",
+    "definition": "Looked at written words and understood them."
   },
   "aloud": {
     "ko": "aloud을 뜻하는 말",
-    "definition": "A useful story word: aloud."
+    "definition": "Using a voice that can be heard."
   },
   "dark": {
     "ko": "dark을 뜻하는 말",
-    "definition": "A useful story word: dark."
+    "definition": "Having little or no light."
   },
   "zigzagging": {
-    "ko": "zigzagging을 뜻하는 말",
-    "definition": "A useful story word: zigzagging."
+    "ko": "지그재그로 움직이는",
+    "definition": "Moving from side to side with repeated sharp turns."
   },
   "through": {
     "ko": "through을 뜻하는 말",
-    "definition": "A useful story word: through."
+    "definition": "From one side to the other."
   },
   "water": {
     "ko": "water을 뜻하는 말",
-    "definition": "A useful story word: water."
+    "definition": "The clear liquid found in seas, rivers, and rain."
   },
   "heading": {
     "ko": "heading을 뜻하는 말",
-    "definition": "A useful story word: heading."
+    "definition": "Moving in a particular direction."
   },
   "toward": {
     "ko": "toward을 뜻하는 말",
-    "definition": "A useful story word: toward."
+    "definition": "In the direction of something."
   },
   "took": {
     "ko": "took을 뜻하는 말",
-    "definition": "A useful story word: took."
+    "definition": "Carried or moved something, or received it."
   },
   "forever": {
     "ko": "forever을 뜻하는 말",
-    "definition": "A useful story word: forever."
+    "definition": "For all time."
   },
   "tree": {
     "ko": "tree을 뜻하는 말",
-    "definition": "A useful story word: tree."
+    "definition": "A tall plant with a trunk and branches."
   },
   "house": {
     "ko": "house을 뜻하는 말",
-    "definition": "A useful story word: house."
+    "definition": "A building where people live."
   },
   "little": {
     "ko": "little을 뜻하는 말",
-    "definition": "A useful story word: little."
+    "definition": "Small in size."
   },
   "closer": {
     "ko": "closer을 뜻하는 말",
-    "definition": "A useful story word: closer."
+    "definition": "Nearer in distance."
   },
   "felt": {
     "ko": "felt을 뜻하는 말",
-    "definition": "A useful story word: felt."
+    "definition": "Experienced a feeling or sensed something."
   },
   "something": {
     "ko": "something을 뜻하는 말",
-    "definition": "A useful story word: something."
+    "definition": "An unspecified thing."
   },
   "open": {
-    "ko": "open을 뜻하는 말",
-    "definition": "A useful story word: open."
+    "ko": "열린",
+    "definition": "Not closed; allowing entry or view."
   },
   "time": {
-    "ko": "time을 뜻하는 말",
-    "definition": "A useful story word: time."
+    "ko": "시대",
+    "definition": "A measured period or moment."
   },
   "passed": {
-    "ko": "passed을 뜻하는 말",
-    "definition": "A useful story word: passed."
+    "ko": "지나갔다",
+    "definition": "Went by or moved past."
   },
   "since": {
     "ko": "since을 뜻하는 말",
-    "definition": "A useful story word: since."
+    "definition": "From a time in the past until now."
   },
   "left": {
     "ko": "left을 뜻하는 말",
-    "definition": "A useful story word: left."
+    "definition": "Went away or remained on the side opposite right."
   },
   "breaking": {
     "ko": "breaking을 뜻하는 말",
-    "definition": "A useful story word: breaking."
+    "definition": "Separating into pieces or stopping something from working."
   },
   "won’t": {
     "ko": "하지 않을 것이다",
@@ -1030,5 +1026,897 @@
   "too": {
     "ko": "또한",
     "definition": "A word meaning also or as well."
+  },
+  "book": {
+    "ko": "책",
+    "definition": "Pages fastened together for reading."
+  },
+  "cover": {
+    "ko": "표지",
+    "definition": "The outside part of a book."
+  },
+  "guide": {
+    "ko": "안내서",
+    "definition": "A book or person that shows how to find or do something."
+  },
+  "plain": {
+    "ko": "평범한",
+    "definition": "Simple and without decoration."
+  },
+  "gray": {
+    "ko": "회색의",
+    "definition": "Having a color between black and white."
+  },
+  "words": {
+    "ko": "단어",
+    "definition": "Written or spoken units of language."
+  },
+  "corals": {
+    "ko": "산호들",
+    "definition": "Small sea animals that build hard reefs."
+  },
+  "sea": {
+    "ko": "바다",
+    "definition": "A large area of salt water."
+  },
+  "animals": {
+    "ko": "동물들",
+    "definition": "Living creatures that are not plants."
+  },
+  "skeletons": {
+    "ko": "뼈대",
+    "definition": "The hard inner structure supporting a body."
+  },
+  "remain": {
+    "ko": "남아 있다",
+    "definition": "Continue to be in the same place or state."
+  },
+  "shook": {
+    "ko": "흔들었다",
+    "definition": "Moved from side to side."
+  },
+  "head": {
+    "ko": "머리",
+    "definition": "The part of the body above the neck."
+  },
+  "ours": {
+    "ko": "우리의 것",
+    "definition": "Belonging to us."
+  },
+  "teeny": {
+    "ko": "아주 작은",
+    "definition": "Very small."
+  },
+  "peek": {
+    "ko": "힐끗 보다",
+    "definition": "Look quickly or secretly."
+  },
+  "stepped": {
+    "ko": "걸음을 옮겼다",
+    "definition": "Moved by taking a step."
+  },
+  "carefully": {
+    "ko": "조심스럽게",
+    "definition": "With care to avoid danger or mistakes."
+  },
+  "sharp": {
+    "ko": "날카로운",
+    "definition": "Having a thin edge or point that can cut."
+  },
+  "seats": {
+    "ko": "좌석",
+    "definition": "Places made for sitting."
+  },
+  "computer": {
+    "ko": "컴퓨터",
+    "definition": "An electronic machine that processes information."
+  },
+  "control panel": {
+    "ko": "조작 패널",
+    "definition": "A set of controls used to operate a machine."
+  },
+  "built": {
+    "ko": "만들어진",
+    "definition": "Made or constructed."
+  },
+  "was": {
+    "ko": "~이었다",
+    "definition": "Describes a state in the past."
+  },
+  "long": {
+    "ko": "오래",
+    "definition": "For a large amount of time."
+  },
+  "for": {
+    "ko": "~을 위해",
+    "definition": "Used to show a purpose."
+  },
+  "thinking": {
+    "ko": "생각하는",
+    "definition": "Using the mind to consider something."
+  },
+  "about": {
+    "ko": "~에 관해",
+    "definition": "On the subject of something."
+  },
+  "tree house": {
+    "ko": "나무 위의 집",
+    "definition": "A small house built in a tree."
+  },
+  "back": {
+    "ko": "다시 돌아가",
+    "definition": "Toward an earlier place or position."
+  },
+  "that": {
+    "ko": "저것",
+    "definition": "Used to point to something."
+  },
+  "sister": {
+    "ko": "여동생",
+    "definition": "A girl with the same parents."
+  },
+  "she": {
+    "ko": "그녀는",
+    "definition": "Refers to a girl or woman."
+  },
+  "and": {
+    "ko": "그리고",
+    "definition": "Used to join words or ideas."
+  },
+  "us": {
+    "ko": "우리에게",
+    "definition": "The speaker and another person or people."
+  },
+  "told": {
+    "ko": "말해 주었다",
+    "definition": "Gave someone information using words."
+  },
+  "you": {
+    "ko": "너",
+    "definition": "The person being spoken to."
+  },
+  "real": {
+    "ko": "진짜인",
+    "definition": "Actually existing."
+  },
+  "it": {
+    "ko": "그것은",
+    "definition": "Refers to a thing or animal already mentioned."
+  },
+  "this": {
+    "ko": "이것",
+    "definition": "Used to point to something nearby."
+  },
+  "just": {
+    "ko": "그냥",
+    "definition": "Simply without another reason."
+  },
+  "coming": {
+    "ko": "가는 중인",
+    "definition": "Moving toward someone or a place."
+  },
+  "see": {
+    "ko": "보다",
+    "definition": "To notice something with your eyes."
+  },
+  "same": {
+    "ko": "같은",
+    "definition": "Exactly alike."
+  },
+  "mean": {
+    "ko": "뜻하다",
+    "definition": "To have a particular meaning."
+  },
+  "he": {
+    "ko": "그는",
+    "definition": "Refers to a boy or man already mentioned."
+  },
+  "pencil": {
+    "ko": "연필",
+    "definition": "A tool used for writing or drawing."
+  },
+  "into": {
+    "ko": "~안으로",
+    "definition": "From outside to inside."
+  },
+  "then": {
+    "ko": "그런 다음",
+    "definition": "After that time or event."
+  },
+  "where": {
+    "ko": "어디에",
+    "definition": "In or to what place."
+  },
+  "a": {
+    "ko": "하나의",
+    "definition": "One single thing."
+  },
+  "night": {
+    "ko": "밤",
+    "definition": "The dark part of the day."
+  },
+  "get": {
+    "ko": "얻다 / 가다",
+    "definition": "To obtain something or reach a place."
+  },
+  "slipped": {
+    "ko": "미끄러졌다",
+    "definition": "Lost a firm hold on the ground."
+  },
+  "we": {
+    "ko": "우리는",
+    "definition": "The speaker and other people."
+  },
+  "let’s go": {
+    "ko": "가자",
+    "definition": "An expression urging someone to leave."
+  },
+  "ran": {
+    "ko": "달렸다",
+    "definition": "Moved quickly on foot."
+  },
+  "trees": {
+    "ko": "나무들",
+    "definition": "Tall plants with wooden trunks and branches."
+  },
+  "they": {
+    "ko": "그들은",
+    "definition": "Refers to people or things already mentioned."
+  },
+  "wooden": {
+    "ko": "나무로 된",
+    "definition": "Made of wood."
+  },
+  "is": {
+    "ko": "~이다",
+    "definition": "Describes a present state."
+  },
+  "looked out": {
+    "ko": "밖을 내다보았다",
+    "definition": "Looked from inside toward the outside."
+  },
+  "someone": {
+    "ko": "누군가",
+    "definition": "A person whose name is not given."
+  },
+  "rope ladder": {
+    "ko": "밧줄 사다리",
+    "definition": "A ladder with rope sides."
+  },
+  "librarian": {
+    "ko": "사서",
+    "definition": "A person who works with books in a library."
+  },
+  "light": {
+    "ko": "빛",
+    "definition": "What makes things visible."
+  },
+  "glasses": {
+    "ko": "안경",
+    "definition": "Lenses worn to help someone see."
+  },
+  "pushed": {
+    "ko": "눌렀다",
+    "definition": "Pressed something with the hand."
+  },
+  "magician": {
+    "ko": "마법사",
+    "definition": "A person who can perform magic in the story."
+  },
+  "camelot": {
+    "ko": "캐멀롯",
+    "definition": "King Arthur’s home in the story."
+  },
+  "said": {
+    "ko": "말했다",
+    "definition": "Spoke words."
+  },
+  "kind": {
+    "ko": "다정한",
+    "definition": "Friendly and caring."
+  },
+  "questions": {
+    "ko": "질문들",
+    "definition": "Things asked to get information."
+  },
+  "find": {
+    "ko": "찾다",
+    "definition": "Discover something by searching."
+  },
+  "how": {
+    "ko": "어떻게",
+    "definition": "Asks about the way something happens."
+  },
+  "reached": {
+    "ko": "도착했다",
+    "definition": "Arrived at a place."
+  },
+  "pulled": {
+    "ko": "당겼다",
+    "definition": "Moved something toward oneself."
+  },
+  "paper": {
+    "ko": "종이",
+    "definition": "A thin material used for writing."
+  },
+  "scroll": {
+    "ko": "두루마리",
+    "definition": "A long piece of writing material rolled up."
+  },
+  "answer": {
+    "ko": "대답",
+    "definition": "Words spoken in reply to a question."
+  },
+  "wish": {
+    "ko": "바라다",
+    "definition": "Want something to happen."
+  },
+  "found": {
+    "ko": "찾았다",
+    "definition": "Discovered something."
+  },
+  "let go": {
+    "ko": "놓아주었다",
+    "definition": "Stopped holding someone."
+  },
+  "promise": {
+    "ko": "약속하다",
+    "definition": "To say firmly that you will do something."
+  },
+  "hand": {
+    "ko": "손",
+    "definition": "The part at the end of an arm."
+  },
+  "started": {
+    "ko": "시작했다",
+    "definition": "Began doing something."
+  },
+  "squeezed": {
+    "ko": "꼭 쥐었다",
+    "definition": "Pressed something firmly."
+  },
+  "everything": {
+    "ko": "모든 것",
+    "definition": "All the things in a situation."
+  },
+  "absolutely still": {
+    "ko": "완전히 고요한",
+    "definition": "Completely without movement."
+  },
+  "eyes": {
+    "ko": "눈",
+    "definition": "The parts of the body used for seeing."
+  },
+  "only": {
+    "ko": "유일한",
+    "definition": "With no others."
+  },
+  "were": {
+    "ko": "~이었다",
+    "definition": "Describes the past state of more than one person or thing."
+  },
+  "picked up": {
+    "ko": "집어 들었다",
+    "definition": "Lifted something with the hand."
+  },
+  "unrolled": {
+    "ko": "펼쳤다",
+    "definition": "Opened something that had been rolled up."
+  },
+  "rock": {
+    "ko": "바위",
+    "definition": "A large piece of hard natural stone."
+  },
+  "flipped": {
+    "ko": "휙 넘겼다",
+    "definition": "Turned something over quickly."
+  },
+  "picked": {
+    "ko": "집어 들었다",
+    "definition": "Lifted something with the hand."
+  },
+  "picture": {
+    "ko": "그림",
+    "definition": "An image showing a person, object, or scene."
+  },
+  "stacks": {
+    "ko": "쌓아 놓은 더미들",
+    "definition": "Groups of things placed one on another."
+  },
+  "look at": {
+    "ko": "~을 보다",
+    "definition": "To direct your eyes toward something."
+  },
+  "cried": {
+    "ko": "외쳤다",
+    "definition": "Called out loudly with strong feeling."
+  },
+  "don’t think": {
+    "ko": "~라고 생각하지 않다",
+    "definition": "Believe that something is not true."
+  },
+  "strange": {
+    "ko": "이상한",
+    "definition": "Unusual or unfamiliar."
+  },
+  "half": {
+    "ko": "절반",
+    "definition": "One of two equal parts."
+  },
+  "huge": {
+    "ko": "거대한",
+    "definition": "Very large."
+  },
+  "study": {
+    "ko": "살펴보다",
+    "definition": "To look at something carefully to learn."
+  },
+  "floor": {
+    "ko": "바닥",
+    "definition": "The surface you walk on."
+  },
+  "sighed": {
+    "ko": "한숨 쉬었다",
+    "definition": "Let out a long breath because of a feeling."
+  },
+  "figure": {
+    "ko": "사람의 형체",
+    "definition": "A person whose shape can be seen."
+  },
+  "turned": {
+    "ko": "돌아섰다",
+    "definition": "Changed the direction of the body or an object."
+  },
+  "shut": {
+    "ko": "닫혔다",
+    "definition": "Closed."
+  },
+  "page": {
+    "ko": "페이지",
+    "definition": "One side of a sheet in a book."
+  },
+  "protect": {
+    "ko": "보호하다",
+    "definition": "To keep something safe from harm."
+  },
+  "looked up": {
+    "ko": "올려다보았다",
+    "definition": "Directed the eyes upward."
+  },
+  "wrong": {
+    "ko": "잘못된",
+    "definition": "Not right or as expected."
+  },
+  "showed": {
+    "ko": "보여 주었다",
+    "definition": "Made something visible."
+  },
+  "hands": {
+    "ko": "손들",
+    "definition": "The body parts at the ends of the arms."
+  },
+  "too late": {
+    "ko": "너무 늦은",
+    "definition": "Past the time when something can be done."
+  },
+  "slid": {
+    "ko": "미끄러져 움직였다",
+    "definition": "Moved smoothly along a surface."
+  },
+  "forget it": {
+    "ko": "그만두다, 신경 쓰지 않다",
+    "definition": "An expression telling someone to stop thinking about an idea."
+  },
+  "lit": {
+    "ko": "불을 붙였다",
+    "definition": "Made something start burning."
+  },
+  "under": {
+    "ko": "~아래에",
+    "definition": "In a lower position than something."
+  },
+  "moving": {
+    "ko": "움직이는",
+    "definition": "Changing position."
+  },
+  "away": {
+    "ko": "멀리",
+    "definition": "At a distance from a place."
+  },
+  "bet": {
+    "ko": "틀림없다고 생각하다",
+    "definition": "To feel sure that something is true."
+  },
+  "great": {
+    "ko": "멋진",
+    "definition": "Very good or wonderful."
+  },
+  "go back": {
+    "ko": "돌아가다",
+    "definition": "To return to an earlier place."
+  },
+  "here": {
+    "ko": "여기에",
+    "definition": "In this place."
+  },
+  "what if": {
+    "ko": "만약 ~라면",
+    "definition": "Used to imagine a possible situation."
+  },
+  "gone": {
+    "ko": "사라진",
+    "definition": "No longer there."
+  },
+  "softly": {
+    "ko": "부드럽게",
+    "definition": "In a gentle or quiet way."
+  },
+  "outside": {
+    "ko": "밖을",
+    "definition": "In or toward a place beyond a building."
+  },
+  "yellow": {
+    "ko": "노란색의",
+    "definition": "Having the color of a lemon."
+  },
+  "past": {
+    "ko": "과거",
+    "definition": "A time before now."
+  },
+  "blue": {
+    "ko": "파란색의",
+    "definition": "Having the color of a clear sky."
+  },
+  "stay": {
+    "ko": "머무르다",
+    "definition": "To remain in a place."
+  },
+  "fingers": {
+    "ko": "손가락들",
+    "definition": "The five parts at the end of a hand."
+  },
+  "antlers": {
+    "ko": "가지처럼 갈라진 뿔",
+    "definition": "The branched horns of a deer."
+  },
+  "pounds": {
+    "ko": "파운드",
+    "definition": "Units used to measure weight."
+  },
+  "added": {
+    "ko": "덧붙였다",
+    "definition": "Put another item with others."
+  },
+  "laughed": {
+    "ko": "웃었다",
+    "definition": "Made a happy sound with the voice."
+  },
+  "brother": {
+    "ko": "오빠",
+    "definition": "A boy or man with the same parents."
+  },
+  "nuts": {
+    "ko": "제정신이 아닌",
+    "definition": "Acting in a foolish or crazy way."
+  },
+  "kiss": {
+    "ko": "입맞춤",
+    "definition": "A touch with the lips showing affection."
+  },
+  "tossed": {
+    "ko": "가볍게 던졌다",
+    "definition": "Threw something lightly into the air."
+  },
+  "smooth": {
+    "ko": "매끈한",
+    "definition": "Even and without rough parts."
+  },
+  "solved": {
+    "ko": "풀린",
+    "definition": "Found the answer to a problem."
+  },
+  "see the": {
+    "ko": "~를 보다",
+    "definition": "To look at a particular thing."
+  },
+  "at all": {
+    "ko": "전혀",
+    "definition": "In any way, used with a negative statement."
+  },
+  "nothing": {
+    "ko": "아무것도 없음",
+    "definition": "Not a single thing."
+  },
+  "looked around": {
+    "ko": "주위를 둘러보았다",
+    "definition": "Looked in different directions."
+  },
+  "ship": {
+    "ko": "배",
+    "definition": "A large boat that travels on water."
+  },
+  "peered": {
+    "ko": "자세히 들여다보았다",
+    "definition": "Looked closely or carefully."
+  },
+  "writing": {
+    "ko": "적는 중인",
+    "definition": "Putting words on paper."
+  },
+  "today": {
+    "ko": "오늘",
+    "definition": "On this day."
+  },
+  "means": {
+    "ko": "뜻한다",
+    "definition": "Has a particular meaning."
+  },
+  "yikes": {
+    "ko": "으악",
+    "definition": "An expression of fear or surprise."
+  },
+  "waves": {
+    "ko": "파도",
+    "definition": "Moving raised water on the sea."
+  },
+  "mountain": {
+    "ko": "산",
+    "definition": "A very high area of land."
+  },
+  "went": {
+    "ko": "갔다",
+    "definition": "Moved to another place."
+  },
+  "behind": {
+    "ko": "~뒤에",
+    "definition": "At the back of something."
+  },
+  "breathed": {
+    "ko": "숨을 내쉬며 말했다",
+    "definition": "Spoke while letting out a breath."
+  },
+  "stopped": {
+    "ko": "멈췄다",
+    "definition": "No longer moved or continued."
+  },
+  "impossible": {
+    "ko": "불가능한",
+    "definition": "Not able to happen or be done."
+  },
+  "never": {
+    "ko": "한 번도 ~않다",
+    "definition": "At no time."
+  },
+  "thing": {
+    "ko": "것",
+    "definition": "An object or item."
+  },
+  "come on": {
+    "ko": "어서",
+    "definition": "Words used to urge someone to act."
+  },
+  "get out of": {
+    "ko": "벗어나오다",
+    "definition": "To leave or remove oneself from something."
+  },
+  "disappeared": {
+    "ko": "사라졌다",
+    "definition": "Could no longer be seen."
+  },
+  "think": {
+    "ko": "생각하다",
+    "definition": "Use the mind to form an idea."
+  },
+  "shadowy": {
+    "ko": "그늘져 어두운",
+    "definition": "Dark because there is little light."
+  },
+  "weird": {
+    "ko": "이상한",
+    "definition": "Unusual and difficult to explain."
+  },
+  "trouble": {
+    "ko": "곤경",
+    "definition": "A difficult or dangerous situation."
+  },
+  "suddenly": {
+    "ko": "갑자기",
+    "definition": "Quickly and unexpectedly."
+  },
+  "bare": {
+    "ko": "잎이 없는",
+    "definition": "Without leaves or covering."
+  },
+  "must have": {
+    "ko": "~했음이 틀림없다",
+    "definition": "Used to say something probably happened."
+  },
+  "distance": {
+    "ko": "멀리 떨어진 곳",
+    "definition": "A place far from where you are."
+  },
+  "make": {
+    "ko": "시키다",
+    "definition": "To cause someone to do something."
+  },
+  "far": {
+    "ko": "멀리",
+    "definition": "At a great distance."
+  },
+  "deep breath": {
+    "ko": "깊은 숨",
+    "definition": "A large breath taken slowly."
+  },
+  "guess": {
+    "ko": "추측하다",
+    "definition": "To give an answer without being certain."
+  },
+  "swim": {
+    "ko": "수영하다",
+    "definition": "To move through water using the body."
+  },
+  "quickly": {
+    "ko": "빠르게",
+    "definition": "At a fast speed."
+  },
+  "closed": {
+    "ko": "닫힌",
+    "definition": "Not open."
+  },
+  "close": {
+    "ko": "가까이",
+    "definition": "At a short distance."
+  },
+  "took off": {
+    "ko": "출발했다",
+    "definition": "Started moving away quickly."
+  },
+  "put": {
+    "ko": "놓았다",
+    "definition": "Moved something into a place."
+  },
+  "held": {
+    "ko": "쥐고 있었다",
+    "definition": "Kept something in the hand."
+  },
+  "gently": {
+    "ko": "부드럽게",
+    "definition": "In a soft and careful way."
+  },
+  "beside": {
+    "ko": "~옆에",
+    "definition": "Next to someone or something."
+  },
+  "corner": {
+    "ko": "구석",
+    "definition": "A place where two sides meet."
+  },
+  "wanted": {
+    "ko": "원했다",
+    "definition": "Had a wish to do something."
+  },
+  "calmer": {
+    "ko": "더 차분한",
+    "definition": "More peaceful or less worried."
+  },
+  "began": {
+    "ko": "시작했다",
+    "definition": "Started to happen."
+  },
+  "scared": {
+    "ko": "겁먹은",
+    "definition": "Feeling afraid."
+  },
+  "heavy": {
+    "ko": "무거운",
+    "definition": "Having a lot of weight."
+  },
+  "heart": {
+    "ko": "심장",
+    "definition": "The organ that pumps blood."
+  },
+  "caught up": {
+    "ko": "따라잡았다",
+    "definition": "Reached someone who was ahead."
+  },
+  "finally": {
+    "ko": "마침내",
+    "definition": "After a wait or several events."
+  },
+  "clinging": {
+    "ko": "매달리는",
+    "definition": "Holding on very tightly."
+  },
+  "shone": {
+    "ko": "빛을 비추었다",
+    "definition": "Gave or directed light."
+  },
+  "laughter": {
+    "ko": "웃음소리",
+    "definition": "The sound of laughing."
+  },
+  "chattered": {
+    "ko": "추워서 이가 딱딱 부딪쳤다",
+    "definition": "Made quick repeated clicking sounds."
+  },
+  "moment": {
+    "ko": "잠깐",
+    "definition": "A very short time."
+  },
+  "already": {
+    "ko": "이미",
+    "definition": "Before now or before the time being discussed."
+  },
+  "warm": {
+    "ko": "따뜻한",
+    "definition": "Having a pleasantly high temperature."
+  },
+  "guess what": {
+    "ko": "있잖아",
+    "definition": "An expression introducing surprising news."
+  },
+  "followed": {
+    "ko": "뒤따랐다",
+    "definition": "Went after someone."
+  },
+  "foot": {
+    "ko": "피트",
+    "definition": "A unit of length equal to twelve inches."
+  },
+  "what about": {
+    "ko": "~는 어때",
+    "definition": "Used to ask about another person or thing."
+  },
+  "treasure": {
+    "ko": "보물",
+    "definition": "Valuable objects such as gold and jewels."
+  },
+  "sand": {
+    "ko": "모래",
+    "definition": "Tiny grains of rock found on a beach."
+  },
+  "maybe": {
+    "ko": "아마도",
+    "definition": "Perhaps; possibly."
+  },
+  "alone": {
+    "ko": "혼자",
+    "definition": "Without another person."
+  },
+  "slanted": {
+    "ko": "비스듬히 비쳤다",
+    "definition": "Shone at an angle."
+  },
+  "rolled up": {
+    "ko": "걷어 올렸다",
+    "definition": "Folded something upward several times."
+  },
+  "tomorrow": {
+    "ko": "내일",
+    "definition": "The day after today."
+  },
+  "sunlight": {
+    "ko": "햇빛",
+    "definition": "Light that comes from the sun."
+  },
+  "shadows": {
+    "ko": "그림자들",
+    "definition": "Dark shapes where light is blocked."
+  },
+  "being": {
+    "ko": "~되고 있는",
+    "definition": "Continuing to happen."
+  },
+  "forget": {
+    "ko": "잊다",
+    "definition": "To stop remembering something."
+  },
+  "smiled": {
+    "ko": "미소 지었다",
+    "definition": "Made a happy expression with the mouth."
+  },
+  "clothes": {
+    "ko": "옷",
+    "definition": "Things worn to cover the body."
   }
 }
